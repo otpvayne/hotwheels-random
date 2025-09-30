@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Disfruta tu Hot Wheels</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <meta name="description" content="Pulsa el botón y disfruta un Hot Wheels aleatorio con su imagen y datos." />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Disfruta tu <span class="hw">Hot Wheels</span></h1>
+  </header>
+<section id="heroIntro" class="hero" aria-label="Introducción">
+  <div class="hero-inner">
+    <h2>Destapa tu Mystery Box</h2>
+    <p>Presiona el botón o usa <kbd>Espacio</kbd> para descubrir un Hot Wheels al azar.</p>
+    <small>Siempre verás algo (API o dataset local).</small>
+  </div>
+</section>
+ 
+  <main>
+    <section class="controls">
+      <!-- Accesibilidad: rol, aria, focus visible -->
+      <button id="enjoyBtn"
+              class="enjoy-btn"
+              type="button"
+              aria-pressed="false"
+              aria-label="Disfruta tu Hot Wheels"
+              title="Disfruta tu Hot Wheels">
+        disfruta tu hotwheels
+      </button>
+
+      <div class="inline-actions" hidden id="inlineActions">
+        <button id="anotherBtn" class="ghost-btn" type="button">otro auto</button>
+        <button id="favBtn" class="ghost-btn" type="button" aria-pressed="false" title="Guardar como favorito">★ favorito</button>
+        <button id="shareBtn" class="ghost-btn" type="button">compartir</button>
+      </div>
+    </section>
+
+    <!-- Área de estados + resultados -->
+    <section class="result"
+             aria-live="polite"
+             aria-atomic="true">
+      <div id="status" class="status" role="status" aria-live="polite">Pulsa el botón para empezar.</div>
+
+      <article id="card" class="car-card" hidden aria-labelledby="carName">
+        <div class="img-wrap">
+          <img id="carImg" src="" alt="" />
+        </div>
+        <div class="meta">
+          <h2 id="carName"></h2>
+          <p class="sub" id="carMeta"></p>
+          <small class="source" id="carSource"></small>
+        </div>
+      </article>
+
+      <div id="errorBox" class="error" hidden role="alert">
+        <p id="errorMsg">Ocurrió un error.</p>
+        <button id="retryBtn" class="retry-btn" type="button">reintentar</button>
+      </div>
+    </section>
+    <!-- Overlay Mystery Box -->
+<div id="mysteryOverlay" class="mystery-overlay" aria-hidden="true" role="dialog" aria-label="Caja sorpresa">
+  <div class="mystery-backdrop"></div>
+
+  <div class="mystery-stage" role="document">
+    <div class="sparkle"></div>
+
+    <!-- La caja -->
+    <div class="box">
+      <div class="box-lid"></div>
+      <div class="box-body"></div>
+      <div class="box-glow"></div>
+    </div>
+
+    <!-- Área de revelación -->
+    <div class="reveal" aria-live="polite" aria-atomic="true">
+      <div class="reveal-imgwrap">
+        <img id="revealImg" alt="" />
+      </div>
+      <h3 id="revealName"></h3>
+      <p id="revealMeta" class="reveal-meta"></p>
+      <button id="closeRevealBtn" class="reveal-btn" type="button" aria-label="Cerrar y ver tarjeta">¡seguir!</button>
+    </div>
+
+    <!-- Canvas confeti -->
+    <canvas id="confettiCanvas" class="confetti"></canvas>
+  </div>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Proyecto estático sin dependencias. Datos: API/JSON abierto o <code>/data/mock-hotwheels.json</code>.</p>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "hw-0001",
+    "name": "Twin Mill",
+    "image": "https://res.cloudinary.com/dqzbpcpaq/image/upload/v1759263895/Gemini_Generated_Image_u2xjwnu2xjwnu2xj_kxsaeg.png",
+    "year": "1969",
+    "series": "Original 16"
+  },
+  {
+    "id": "hw-0002",
+    "name": "Bone Shaker",
+    "image": "https://res.cloudinary.com/dqzbpcpaq/image/upload/v1759264368/Gemini_Generated_Image_3dz4t3dz4t3dz4t3_lmfc9q.png",
+    "year": "2006",
+    "series": "Classics"
+  },
+  {
+    "id": "hw-0003",
+    "name": "Volkswagen Drag Bus",
+    "image": "https://res.cloudinary.com/dqzbpcpaq/image/upload/v1759264477/Gemini_Generated_Image_42l1nx42l1nx42l1_oipjsm.png",
+    "year": "1996",
+    "series": "First Editions"
+  },
+  {
+    "id": "hw-0004",
+    "name": "’67 Camaro",
+    "image": "https://res.cloudinary.com/dqzbpcpaq/image/upload/v1759264547/Gemini_Generated_Image_iv80i3iv80i3iv80_n7acma.png",
+    "year": "1983",
+    "series": "Hot Ones"
+  },
+  {
+    "id": "hw-0005",
+    "name": "Dodge Viper GTS-R",
+    "image": "https://res.cloudinary.com/dqzbpcpaq/image/upload/v1759264671/Gemini_Generated_Image_mevdjpmevdjpmevd_aaaexi.png",
+    "year": "1999",
+    "series": "Race"
+  },
+  {
+    "id": "hw-0006",
+    "name": "Nissan Skyline GT-R (R34)",
+    "image": "https://res.cloudinary.com/dqzbpcpaq/image/upload/v1759264822/Gemini_Generated_Image_u98kcku98kcku98k_tr3cuq.png",
+    "year": "2002",
+    "series": "Mainline"
+  },
+  {
+    "id": "hw-0007",
+    "name": "Custom ’77 Dodge Van",
+    "image": "https://res.cloudinary.com/dqzbpcpaq/image/upload/v1759264936/Gemini_Generated_Image_1fwf6n1fwf6n1fwf_s1dno2.png",
+    "year": "2008",
+    "series": "Mainline"
+  },
+  {
+    "id": "hw-0008",
+    "name": "Mercedes-Benz 300 SL",
+    "image": "https://res.cloudinary.com/dqzbpcpaq/image/upload/v1759265123/Gemini_Generated_Image_f9s98of9s98of9s9_etpcrg.png",
+    "year": "2017",
+    "series": "Car Culture"
+  },
+  {
+    "id": "hw-0009",
+    "name": "Bugatti Chiron",
+    "image": "https://res.cloudinary.com/dqzbpcpaq/image/upload/v1759265210/Gemini_Generated_Image_txcm4ftxcm4ftxcm_x7jdna.png",
+    "year": "2019",
+    "series": "Mainline"
+  },
+  {
+    "id": "hw-0010",
+    "name": "Ford Escort RS1600",
+    "image": "https://res.cloudinary.com/dqzbpcpaq/image/upload/v1759265382/Gemini_Generated_Image_qqnz9zqqnz9zqqnz_ocmvcs.png",
+    "year": "2014",
+    "series": "Mainline"
+  }
+]
